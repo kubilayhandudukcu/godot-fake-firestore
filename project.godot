@@ -1,0 +1,5 @@
+; Minimal project so the self-test can run.
+config_version=5
+
+[application]
+config/name="godot-fake-firestore"
